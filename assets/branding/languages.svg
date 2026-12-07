@@ -11,43 +11,43 @@ font-weight="bold" fill="#a78bfa">NEKOSCRIPT // LANGUAGES</text>
 <text x="30" y="68" font-size="12"
 fill="#94a3b8">PUBLIC REPOSITORIES // SOURCE CODE</text>
 
-<rect x="30.000" y="85" width="516.726"
+<rect x="30.000" y="85" width="519.861"
 height="18" fill="#69edc5"/>
 
 <circle cx="37" cy="135" r="6" fill="#69edc5"/>
 <text x="55" y="140" font-size="16"
 fill="#e6edf3">Python</text>
 <text x="450" y="140" text-anchor="end"
-font-size="16" fill="#94a3b8">57.4%</text>
+font-size="16" fill="#94a3b8">57.8%</text>
 
-<rect x="546.726" y="85" width="164.543"
+<rect x="549.861" y="85" width="162.027"
 height="18" fill="#a78bfa"/>
 
 <circle cx="497" cy="135" r="6" fill="#a78bfa"/>
 <text x="515" y="140" font-size="16"
 fill="#e6edf3">PHP</text>
 <text x="910" y="140" text-anchor="end"
-font-size="16" fill="#94a3b8">18.3%</text>
+font-size="16" fill="#94a3b8">18.0%</text>
 
-<rect x="711.269" y="85" width="110.894"
+<rect x="711.888" y="85" width="109.198"
 height="18" fill="#e0af68"/>
 
 <circle cx="37" cy="170" r="6" fill="#e0af68"/>
 <text x="55" y="175" font-size="16"
 fill="#e6edf3">Jupyter Notebook</text>
 <text x="450" y="175" text-anchor="end"
-font-size="16" fill="#94a3b8">12.3%</text>
+font-size="16" fill="#94a3b8">12.1%</text>
 
-<rect x="822.163" y="85" width="67.415"
+<rect x="821.087" y="85" width="66.384"
 height="18" fill="#60a5fa"/>
 
 <circle cx="497" cy="170" r="6" fill="#60a5fa"/>
 <text x="515" y="175" font-size="16"
 fill="#e6edf3">CSS</text>
 <text x="910" y="175" text-anchor="end"
-font-size="16" fill="#94a3b8">7.5%</text>
+font-size="16" fill="#94a3b8">7.4%</text>
 
-<rect x="889.578" y="85" width="25.275"
+<rect x="887.471" y="85" width="25.510"
 height="18" fill="#f0abfc"/>
 
 <circle cx="37" cy="205" r="6" fill="#f0abfc"/>
@@ -56,16 +56,16 @@ fill="#e6edf3">JavaScript</text>
 <text x="450" y="210" text-anchor="end"
 font-size="16" fill="#94a3b8">2.8%</text>
 
-<rect x="914.853" y="85" width="8.194"
+<rect x="912.981" y="85" width="9.480"
 height="18" fill="#94a3b8"/>
 
 <circle cx="497" cy="205" r="6" fill="#94a3b8"/>
 <text x="515" y="210" font-size="16"
 fill="#e6edf3">Shell</text>
 <text x="910" y="210" text-anchor="end"
-font-size="16" fill="#94a3b8">0.9%</text>
+font-size="16" fill="#94a3b8">1.1%</text>
 
-<rect x="923.047" y="85" width="3.381"
+<rect x="922.460" y="85" width="3.330"
 height="18" fill="#f7768e"/>
 
 <circle cx="37" cy="240" r="6" fill="#f7768e"/>
@@ -74,14 +74,14 @@ fill="#e6edf3">HTML</text>
 <text x="450" y="245" text-anchor="end"
 font-size="16" fill="#94a3b8">0.4%</text>
 
-<rect x="926.428" y="85" width="3.572"
+<rect x="925.790" y="85" width="4.210"
 height="18" fill="#7dcfff"/>
 
 <circle cx="497" cy="240" r="6" fill="#7dcfff"/>
 <text x="515" y="245" font-size="16"
 fill="#e6edf3">Others</text>
 <text x="910" y="245" text-anchor="end"
-font-size="16" fill="#94a3b8">0.4%</text>
+font-size="16" fill="#94a3b8">0.5%</text>
 
 <path d="M30 275 H930" stroke="#293449"/>
 <text x="480" y="300" text-anchor="middle"
